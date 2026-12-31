@@ -37,7 +37,7 @@ class MeshEngine(
 
     private val advertiser = BleAdvertiser(adapter)
     private val gattServer = BleGattServer(context) { data, dev -> onPacket(data, dev) }
-    private val clientPool = BleClientPool(
+    private val clientPool: BleClientPool = BleClientPool(
         context,
         onPacketIn = { data, dev -> onPacket(data, dev) },
         onConnected = { dev ->
