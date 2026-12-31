@@ -1,4 +1,4 @@
-# AEGIS — Offline Bluetooth LE Mesh Chat for Android
+# ChatFlow — Offline Bluetooth LE Mesh Chat for Android
 
 > Computer Networks course project. Inspired by [BitChat](https://github.com/permissionlesstech/bitchat) (iOS) — rebuilt natively for Android with a simplified academic feature set.
 
