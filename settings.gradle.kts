@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "AEGIS"
+rootProject.name = "ChatFlow"
 include(":app")
